@@ -1,0 +1,16 @@
+'''joeis-db''' stores parameter tables for the generation of programs that compute the terms of '''[https://oeis.org The Online Encyclopedia of Integer Sequences (OEIS)]'''. The tables were used to generate Java programs for Sean Irvine's project '''[https://github.com/archmageirvine/joeis jOEIS]''', but they can likewise be used to generate code in other programming languages like Python, SageMath, C, PARI, Maple etc.
+
+There is one parameter table for each group of similar OEIS sequences. The following groups are currently available in the <code>data</code> subdirectory:
+* <code>a007273    - </code>inverses of cyclotomic polynomials
+* <code>aliquot    - </code>Aliquot sequences
+* <code>basefract  - </code>decimal expansion of fractions n/d
+* <code>cofrsnum   - </code>numerators/denominators of convergents of continued fractions for sqrt(n)
+* <code>cofrsqrt   - </code>(periodic) terms continued fractions for sqrt(n)
+* <code>coxeter    - </code>number of reduced words of length n in some Coxeter group
+* <code>padding    - </code>sequences that end in periodic terms
+* <code>periodic   - </code>purely periodic sequences
+* <code>recperiod  - </code>periodic sequences from simple linear recurrence signatures 
+* <code>sigperiod  - </code>periodic sequences from special linear recurrence signatures 
+
+There is a separate big table for linear and holonomic recurrences, ordinary generating functions, periodic, padding, and finite sequences:
+* holref     - 
