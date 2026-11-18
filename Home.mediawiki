@@ -7,6 +7,7 @@ There is one parameter table for each group of similar OEIS sequences. The follo
 * <code>cofrsnum   - </code>numerators/denominators of convergents of continued fractions for sqrt(n)
 * <code>cofrsqrt   - </code>(periodic) terms continued fractions for sqrt(n)
 * <code>coxeter    - </code>number of reduced words of length n in some Coxeter group
+* <code>divisors   - </code>divisors of a single number
 * <code>padding    - </code>sequences that end in periodic terms
 * <code>periodic   - </code>purely periodic sequences
 * <code>recperiod  - </code>periodic sequences from simple linear recurrence signatures 
